@@ -1,0 +1,11 @@
+version: 1
+title: Humanread GitHub Integration Test
+slug: humanread-github-integration-test-3c2718
+summary: Dev-only repository creation and push verification.
+author: 示範作者
+chapters:
+- id: 2
+  title: 第一章：連線測試
+  position: 1
+  file: chapters/0001-2.html
+  format: sanitized-html
